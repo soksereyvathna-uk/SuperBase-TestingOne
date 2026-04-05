@@ -39,7 +39,7 @@ export function Specials() {
 
 export function Testimonials() {
   const r = [
-    { t:"The best charcoal chicken I've ever had. The skin is unreal — dark, crispy, smoky. I drive 40 minutes just to come here.", a:"Sarah K., Melbourne" },
+    { t:"The best charcoal chicken I've ever had.", a:"Sarah K., Melbourne" },
     { t:"Went for lunch on a whim, stayed for two hours. Everything from the chicken to the sides is executed with real care.", a:"James T., Fitzroy" },
     { t:"My family's favourite Sunday spot. The kids love the junior meals, we love the wine list. Perfect every single time.", a:"Mei L., Richmond" },
   ];

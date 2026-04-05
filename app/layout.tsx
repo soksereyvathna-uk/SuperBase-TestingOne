@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Charcoal Chicken — Born From the Flame",
+  title: "Charcoal Chicken",
   description: "Slow-cooked over real hardwood charcoal. Melbourne's favourite charcoal chicken restaurant.",
 };
 
